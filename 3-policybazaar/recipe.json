@@ -1,0 +1,12 @@
+{
+  "name": "dec-tools-check",
+  "portal": {
+    "login_url": "https://cloudlabs.nuvepro.com/company/UpwardandOnward/home",
+    "user_prefix": "unowinddec",
+    "password_env": "VM_PASS"
+  },
+  "sample": {"final_user": "01"},
+  "edge": {"shortcuts": []},
+  "lanes": 6,
+  "stagger_seconds": 12
+}

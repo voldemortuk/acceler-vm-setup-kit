@@ -1,0 +1,12 @@
+{
+  "name": "acceler-vm-setup",
+  "displayName": "Acceler VM Setup",
+  "version": "0.1.0",
+  "description": "Set up many CloudLabs Windows VMs the same way. Interviews you about the end state (Edge shortcuts, favorites, desktop icons, per-account steps), captures a sample VM, writes a recipe, then runs it in parallel lanes, stops every lab and audits the result.",
+  "author": {
+    "name": "Utkarsh Raj",
+    "email": "utkarsh@interviewkickstart.com"
+  },
+  "homepage": "https://interviewkickstart.com",
+  "license": "Proprietary · Acceler / Interview Kickstart"
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vmsetup"
+version = "0.1.0"
+description = "Pixel-driven setup of Nuvepro CloudLabs Windows VMs (Edge shortcuts, favorites, desktop icons, custom per-account steps) from a recipe file."
+requires-python = ">=3.9"
+dependencies = ["playwright>=1.40", "Pillow>=9"]
+
+[project.scripts]
+vmsetup = "vmsetup.cli:main"
+
+[tool.setuptools]
+packages = ["vmsetup"]
+
+[tool.setuptools.package-data]
+vmsetup = ["refs/*.png"]

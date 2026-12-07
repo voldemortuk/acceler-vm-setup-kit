@@ -1,0 +1,1 @@
+[["type","Remove-Item $env:USERPROFILE\\Desktop\\setup-day1*.ps1,$env:USERPROFILE\\Downloads\\setup-day1*.ps1 -Force -ErrorAction SilentlyContinue; cls; ls $env:USERPROFILE\\Desktop,$env:USERPROFILE\\Downloads -Name"],["wait",600],["press","Enter"],["wait",5000],["shot","r1"],["type","exit"],["press","Enter"],["wait",2500],["shot","r2"]]

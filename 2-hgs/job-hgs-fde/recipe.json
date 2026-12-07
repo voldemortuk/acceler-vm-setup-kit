@@ -1,0 +1,151 @@
+{
+  "name": "hgs-fde-vm-setup",
+  "portal": {
+    "login_url": "https://cloudlabs.nuvepro.com/company/UpwardandOnward/home",
+    "user_prefix": "unowindowsnovuser",
+    "password_env": "VM_PASS"
+  },
+  "sample": {
+    "final_user": "02"
+  },
+  "edge": {
+    "empty_favorites": true,
+    "close_when_done": true,
+    "shortcuts": [
+      {
+        "name": "HGS FDE Accelerator Content Folder",
+        "url": "https://drive.google.com/drive/u/0/folders/1quYsT0Oo_dcSPxZ-15k-DMfhe2WL9lMb"
+      },
+      {
+        "name": "Day 2 - Demo | RAG",
+        "url_from": "current_tab",
+        "prepare": "colab_copy",
+        "verify_open": true
+      }
+    ]
+  },
+  "custom_steps": {
+    "colab_copy": {
+      "file": "custom/colab_copy.py",
+      "params": {
+        "copy_name": "Day 2 - RAG_Demo.ipynb",
+        "original_ids": [
+          "1TFGrS2TV3ACGh-rBTARmN3A0pYb-jf8V",
+          "1TFGrS2TV3ACGh-rBTARmN3AOpYb-jf8V"
+        ]
+      }
+    }
+  },
+  "desktop": {
+    "states": [
+      {
+        "name": "original",
+        "ref": "desktop_original",
+        "edge_icon": [
+          37,
+          552
+        ],
+        "delete": [
+          [
+            37,
+            135
+          ],
+          [
+            113,
+            135
+          ],
+          [
+            37,
+            240
+          ],
+          [
+            37,
+            345
+          ]
+        ]
+      },
+      {
+        "name": "original_extra",
+        "ref": "desktop_original_extra",
+        "box": [
+          0,
+          0,
+          170,
+          515
+        ],
+        "edge_icon": [
+          37,
+          552
+        ],
+        "delete": [
+          [
+            37,
+            135
+          ],
+          [
+            113,
+            135
+          ],
+          [
+            37,
+            240
+          ],
+          [
+            37,
+            345
+          ],
+          [
+            113,
+            30
+          ]
+        ]
+      },
+      {
+        "name": "partial_vs",
+        "ref": "desktop_partial_vs",
+        "edge_icon": [
+          37,
+          552
+        ],
+        "delete": [
+          [
+            37,
+            345
+          ]
+        ]
+      }
+    ],
+    "final": {
+      "ref": "desktop_final",
+      "edge_icon": [
+        37,
+        240
+      ]
+    },
+    "after_delete_ref": "desktop_after_delete",
+    "arrange": [
+      [
+        [
+          37,
+          448
+        ],
+        [
+          37,
+          135
+        ]
+      ],
+      [
+        [
+          37,
+          552
+        ],
+        [
+          37,
+          240
+        ]
+      ]
+    ]
+  },
+  "lanes": 6,
+  "stagger_seconds": 12
+}

@@ -1,0 +1,1 @@
+[["type", "(New-Object -Com Shell.Application).NameSpace('shell:::{4234d49b-0245-4df3-b780-3893943456e1}').Items() | ?{$_.Name -eq 'Google Chrome'} | %{$_.Verbs() | ?{($_.Name -replace '&','') -match 'Unpin from taskbar'} | %{$_.DoIt()}}; exit"], ["press", "Enter"], ["wait", 5000], ["shot", "b1a"], ["dblclick", 37, 555], ["wait", 15000], ["shot", "b1"]]

@@ -1,0 +1,69 @@
+{
+  "name": "hgs-fde-day4-u05",
+  "portal": {
+    "login_url": "https://cloudlabs.nuvepro.com/company/UpwardandOnward/home",
+    "user_prefix": "unowindowsnovuser",
+    "password_env": "VM_PASS"
+  },
+  "edge": {
+    "empty_favorites": true,
+    "close_when_done": true,
+    "shortcuts": [
+      {
+        "name": "Day 4 - Demo | Multi Agent Systems",
+        "url_from": "current_tab",
+        "prepare": "colab_copy",
+        "verify_open": true
+      }
+    ],
+    "existing_shortcuts": 1,
+    "remove_existing": []
+  },
+  "custom_steps": {
+    "colab_copy": {
+      "file": "custom/colab_copy.py",
+      "params": {
+        "copy_name": "Day 4 - Multi_Agent_Systems_Demo.ipynb",
+        "original_ids": [
+          "1Oeor55b2lperHSQ0RGwClKs3RtzU-B3l"
+        ],
+        "folder_row_ref": "learner_shared_d4",
+        "folder_row_ref_box": [
+          340,
+          456,
+          720,
+          486
+        ],
+        "folder_row_candidates": [
+          312,
+          360,
+          408,
+          456
+        ],
+        "folder_ref": "day4_folder",
+        "file_xy": [
+          394,
+          375
+        ],
+        "orig_ref": "colab_orig_d3",
+        "copy_ref": "colab_copy_d4",
+        "renamed_ref": "colab_renamed_d4",
+        "renamed_ref_dark": null
+      }
+    }
+  },
+  "desktop": {
+    "enforce": false,
+    "states": [],
+    "final": {
+      "ref": "desktop_final",
+      "edge_icon": [
+        37,
+        240
+      ]
+    }
+  },
+  "lanes": 6,
+  "stagger_seconds": 12,
+  "taskbar": true
+}

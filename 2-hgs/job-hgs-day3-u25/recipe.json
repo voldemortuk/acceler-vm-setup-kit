@@ -1,0 +1,35 @@
+{
+  "name": "hgs-fde-day3-u25-variant",
+  "portal": {
+    "login_url": "https://cloudlabs.nuvepro.com/company/UpwardandOnward/home",
+    "user_prefix": "unowindowsnovuser",
+    "password_env": "VM_PASS"
+  },
+  "edge": {
+    "existing_shortcuts": 3,
+    "remove_existing": [
+      {
+        "index": 1,
+        "icon_ref": "tile_icon_colab"
+      }
+    ],
+    "shortcuts": [],
+    "empty_favorites": true,
+    "close_when_done": true
+  },
+  "custom_steps": {},
+  "desktop": {
+    "enforce": false,
+    "states": [],
+    "final": {
+      "ref": "desktop_final",
+      "edge_icon": [
+        37,
+        240
+      ]
+    }
+  },
+  "lanes": 6,
+  "stagger_seconds": 12,
+  "taskbar": true
+}

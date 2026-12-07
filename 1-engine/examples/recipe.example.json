@@ -1,0 +1,30 @@
+{
+  "name": "example-vm-setup",
+  "portal": {
+    "login_url": "https://cloudlabs.nuvepro.com/company/<YOUR-COMPANY>/home",
+    "user_prefix": "<YOUR-USER-PREFIX>",
+    "password_env": "VM_PASS"
+  },
+  "sample": {"final_user": "02", "before_user": "05"},
+  "edge": {
+    "empty_favorites": true,
+    "close_when_done": true,
+    "shortcuts": [
+      {"name": "Course folder", "url": "https://example.com/REPLACE-with-the-real-address"},
+      {"name": "Day 2 notebook", "url_from": "current_tab", "prepare": "make_copy", "verify_open": true}
+    ]
+  },
+  "custom_steps": {
+    "make_copy": {"file": "custom/make_copy.py", "params": {"source_url": "https://example.com/REPLACE", "new_name": "Day 2 notebook"}}
+  },
+  "desktop": {
+    "states": [
+      {"name": "before", "ref": "desktop_before", "edge_icon": [37, 552],
+       "delete": [[37, 135], [113, 135], [37, 240], [37, 345]]}
+    ],
+    "final": {"ref": "desktop_final", "edge_icon": [37, 240]},
+    "arrange": [[[37, 448], [37, 135]], [[37, 552], [37, 240]]]
+  },
+  "lanes": 6,
+  "stagger_seconds": 12
+}

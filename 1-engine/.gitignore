@@ -1,0 +1,17 @@
+# per-job material never goes into the repo: screenshots of client content, run logs, progress files
+jobs/
+runs/
+state/
+refs/
+evidence/
+*.log
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# the engine's own generic reference crops are the one exception
+!engine/vmsetup/refs/
+!engine/vmsetup/refs/*.png
+build/
+dist/
+*.egg-info/

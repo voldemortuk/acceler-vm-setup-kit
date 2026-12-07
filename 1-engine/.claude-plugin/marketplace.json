@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "acceler-tools",
+  "description": "Acceler internal tools for Claude Code.",
+  "owner": {
+    "name": "Utkarsh Raj",
+    "email": "utkarsh@interviewkickstart.com"
+  },
+  "plugins": [
+    {
+      "name": "acceler-vm-setup",
+      "displayName": "Acceler VM Setup",
+      "description": "Set up many CloudLabs Windows VMs the same way: interview, sample-VM capture, recipe, parallel run, stop sweep, read-only audit.",
+      "author": {"name": "Utkarsh Raj"},
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
